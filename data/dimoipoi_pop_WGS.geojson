@@ -1,0 +1,33 @@
+{
+"type": "FeatureCollection",
+"name": "dimoipoi_pop_WGS",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "CODE": 2402, "MUNICIPAL": "ΑΛΜΥΡΟΥ", "POPMUN2021": 16071 }, "geometry": { "type": "Point", "coordinates": [ 22.742372, 39.116592 ] } },
+{ "type": "Feature", "properties": { "CODE": 2503, "MUNICIPAL": "ΣΚΟΠΕΛΟΥ", "POPMUN2021": 4518 }, "geometry": { "type": "Point", "coordinates": [ 23.669553, 39.182502 ] } },
+{ "type": "Feature", "properties": { "CODE": 2502, "MUNICIPAL": "ΑΛΟΝΝΗΣΟΥ", "POPMUN2021": 3139 }, "geometry": { "type": "Point", "coordinates": [ 23.894285, 39.251275 ] } },
+{ "type": "Feature", "properties": { "CODE": 2501, "MUNICIPAL": "ΣΚΙΑΘΟΥ", "POPMUN2021": 5801 }, "geometry": { "type": "Point", "coordinates": [ 23.44091, 39.219906 ] } },
+{ "type": "Feature", "properties": { "CODE": 2404, "MUNICIPAL": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ", "POPMUN2021": 8273 }, "geometry": { "type": "Point", "coordinates": [ 23.268975, 39.191614 ] } },
+{ "type": "Feature", "properties": { "CODE": 2303, "MUNICIPAL": "ΛΙΜΝΗΣ ΠΛΑΣΤΗΡΑ", "POPMUN2021": 5231 }, "geometry": { "type": "Point", "coordinates": [ 21.689524, 39.253005 ] } },
+{ "type": "Feature", "properties": { "CODE": 2207, "MUNICIPAL": "ΦΑΡΣΑΛΩΝ", "POPMUN2021": 16340 }, "geometry": { "type": "Point", "coordinates": [ 22.43775, 39.304929 ] } },
+{ "type": "Feature", "properties": { "CODE": 2302, "MUNICIPAL": "ΑΡΓΙΘΕΑΣ", "POPMUN2021": 3490 }, "geometry": { "type": "Point", "coordinates": [ 21.475684, 39.333304 ] } },
+{ "type": "Feature", "properties": { "CODE": 2306, "MUNICIPAL": "ΣΟΦΑΔΩΝ", "POPMUN2021": 16931 }, "geometry": { "type": "Point", "coordinates": [ 22.085738, 39.237195 ] } },
+{ "type": "Feature", "properties": { "CODE": 2401, "MUNICIPAL": "ΒΟΛΟΥ", "POPMUN2021": 139668 }, "geometry": { "type": "Point", "coordinates": [ 22.909238, 39.381223 ] } },
+{ "type": "Feature", "properties": { "CODE": 2301, "MUNICIPAL": "ΚΑΡΔΙΤΣΑΣ", "POPMUN2021": 55975 }, "geometry": { "type": "Point", "coordinates": [ 21.886366, 39.271537 ] } },
+{ "type": "Feature", "properties": { "CODE": 2403, "MUNICIPAL": "ΖΑΓΟΡΑΣ ΜΟΥΡΕΣΙΟΥ", "POPMUN2021": 4565 }, "geometry": { "type": "Point", "coordinates": [ 23.1527, 39.510702 ] } },
+{ "type": "Feature", "properties": { "CODE": 2304, "MUNICIPAL": "ΜΟΥΖΑΚΙΟΥ", "POPMUN2021": 11248 }, "geometry": { "type": "Point", "coordinates": [ 21.7167, 39.407907 ] } },
+{ "type": "Feature", "properties": { "CODE": 2305, "MUNICIPAL": "ΠΑΛΑΜΑ", "POPMUN2021": 13424 }, "geometry": { "type": "Point", "coordinates": [ 21.974022, 39.50707 ] } },
+{ "type": "Feature", "properties": { "CODE": 2405, "MUNICIPAL": "ΡΗΓΑ ΦΕΡΑΙΟΥ", "POPMUN2021": 8866 }, "geometry": { "type": "Point", "coordinates": [ 22.99263, 39.596909 ] } },
+{ "type": "Feature", "properties": { "CODE": 2603, "MUNICIPAL": "ΠΥΛΗΣ", "POPMUN2021": 12854 }, "geometry": { "type": "Point", "coordinates": [ 21.365882, 39.538611 ] } },
+{ "type": "Feature", "properties": { "CODE": 2204, "MUNICIPAL": "ΚΙΛΕΛΕΡ", "POPMUN2021": 18073 }, "geometry": { "type": "Point", "coordinates": [ 22.623392, 39.505639 ] } },
+{ "type": "Feature", "properties": { "CODE": 2604, "MUNICIPAL": "ΦΑΡΚΑΔΟΝΑΣ", "POPMUN2021": 11353 }, "geometry": { "type": "Point", "coordinates": [ 22.019206, 39.655464 ] } },
+{ "type": "Feature", "properties": { "CODE": 2201, "MUNICIPAL": "ΛΑΡΙΣΑΙΩΝ", "POPMUN2021": 164095 }, "geometry": { "type": "Point", "coordinates": [ 22.336033, 39.621845 ] } },
+{ "type": "Feature", "properties": { "CODE": 2601, "MUNICIPAL": "ΤΡΙΚΚΑΙΩΝ", "POPMUN2021": 78605 }, "geometry": { "type": "Point", "coordinates": [ 21.771501, 39.61177 ] } },
+{ "type": "Feature", "properties": { "CODE": 2602, "MUNICIPAL": "ΜΕΤΕΩΡΩΝ", "POPMUN2021": 19273 }, "geometry": { "type": "Point", "coordinates": [ 21.514047, 39.734314 ] } },
+{ "type": "Feature", "properties": { "CODE": 2202, "MUNICIPAL": "ΑΓΙΑΣ", "POPMUN2021": 10706 }, "geometry": { "type": "Point", "coordinates": [ 22.751314, 39.709716 ] } },
+{ "type": "Feature", "properties": { "CODE": 2206, "MUNICIPAL": "ΤΥΡΝΑΒΟΥ", "POPMUN2021": 22280 }, "geometry": { "type": "Point", "coordinates": [ 22.361261, 39.846683 ] } },
+{ "type": "Feature", "properties": { "CODE": 2205, "MUNICIPAL": "ΤΕΜΠΩΝ", "POPMUN2021": 12012 }, "geometry": { "type": "Point", "coordinates": [ 22.5478, 39.842234 ] } },
+{ "type": "Feature", "properties": { "CODE": 2203, "MUNICIPAL": "ΕΛΑΣΣΟΝΑΣ", "POPMUN2021": 25461 }, "geometry": { "type": "Point", "coordinates": [ 22.151079, 39.945894 ] } }
+]
+}
